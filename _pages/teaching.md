@@ -1,15 +1,12 @@
 ---
 layout: page
-permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
+permalink: /courses/
+title: courses
+description: Lecture notes, quantitative study guides, and selected coursework from Peking University.
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 2
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
-
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+A curated archive of my course notes, study guides, and selected assignments from undergraduate coursework at Peking University, organized by academic year and term. Click any course to view and download the corresponding PDF materials.
 
 {% include courses.liquid %}
