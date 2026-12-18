@@ -19,29 +19,29 @@ cv:
         url: https://yuanpei.pku.edu.cn/
         area: Politics, Philosophy, and Economics (PPE)
         studyType: B.A. (Expected)
-        start_date: 2024-09
-        end_date: present
+        start_date: 2024
+        end_date: Present
         highlights:
           - Core training across political science, sociology, economics, and quantitative social science methods.
           - Coursework includes Political Psychology, Frontiers in Political Science, Data Analysis Techniques, Data Thinking and Analysis in Social Sciences, Comparative Politics, and History of Western Political Thought.
 
-    Research & Selected Papers:
+    Projects:
       - name: "Encouraging Exploration or Inducing Arbitrage: How the Pass/No-Pass Policy Shapes Course Selection at Peking University"
         summary: "34th Peking University Challenge Cup entry (co-authored). Investigates how non-punitive grading reform (P/NP) shapes student course selection using conjoint and list experiments (N = 355 respondents; 1,775 course profiles)."
-        start_date: 2025-10
-        end_date: 2026-03
+        start_date: 2025-10-01
+        end_date: 2026-03-31
         highlights:
           - Designed and analyzed conjoint and list experiments examining heterogeneous effects across GPA sensitivity and interdisciplinary interest.
 
       - name: "Seeing Inequality: How Socioeconomic Inequality Shapes Political Attitudes"
         summary: "Empirical research paper for Political Psychology analyzing how subjective inequality cues shape public opinion and political attitudes."
-        start_date: 2026-03
-        end_date: 2026-06
+        start_date: 2026-03-01
+        end_date: 2026-06-30
 
       - name: "UN Security Council Article 51 Self-Defense Notifications: LLM-Assisted Database & Analysis"
         summary: "Course project in Data Thinking and Analysis in Social Sciences building a structured legal-text dataset and visualization workflow using large language models."
-        start_date: 2026-03
-        end_date: 2026-06
+        start_date: 2026-03-01
+        end_date: 2026-06-30
 
     Skills:
       - name: Quantitative & Computational Methods

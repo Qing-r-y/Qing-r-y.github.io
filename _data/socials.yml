@@ -6,4 +6,4 @@ github_username: Qing-r-y
 # scholar_userid: # your Google Scholar ID
 # orcid_id: # your ORCID ID
 # wechat_qr: # filename in assets/img/ (e.g., wechat-qr.png)
-rss_icon: false
+# rss_icon: true # uncomment to show the RSS icon
